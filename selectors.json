@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-03",
+  "updated": "2026-12-11",
   "platforms": {
     "netflix": {
       "skip": [
@@ -32,12 +32,15 @@
         "button.skip__button",
         "[data-testid=\"skip-intro-button\"]",
         "[data-testid=\"skip-recap-button\"]",
-        "[data-gv2elementkey=\"skipIntro\"]"
+        "[data-gv2elementkey=\"skipIntro\"]",
+        "[data-testid=\"skip-button\"]"
       ],
       "next": [
         "[data-testid=\"up-next-play-button\"]",
         "button[data-gv2elementkey=\"playNext\"]",
-        "[data-testid=\"next-episode-button\"]"
+        "[data-testid=\"next-episode-button\"]",
+        ".upnext__button button",
+        ".upnext__button"
       ],
       "still": [
         "[data-testid=\"continue-watching-button\"]"
