@@ -96,5 +96,6 @@ cp.textContent = t[7]; cp.hidden = !code;
 cp.onclick = async () => { try { await navigator.clipboard.writeText(code); cp.textContent = t[8]; setTimeout(() => { cp.textContent = t[7]; }, 1500); } catch (e) {} };
 $('note').textContent = t[9];
 </script>
+<!-- Cloudflare Web Analytics (çerezsiz, kişisel veri yok) --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e7905c7f1bc54937bf4188b0ecd92c51"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
